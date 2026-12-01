@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+seaborn
+statsmodels
+patsy
+scikit-learn
+numba
+h5py
+setuptools
+wheel
+# Optional Unit V:
+# pyspark
+# torch
+# tensorflow

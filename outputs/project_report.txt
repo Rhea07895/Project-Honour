@@ -1,0 +1,59 @@
+OMNICHANNEL MARKETING MIX MODELING & ADSTOCK BUDGET OPTIMIZER
+====================================================================
+
+Model validation
+Durbin-Watson statistic: 3.0062
+Scikit-learn MAE: 2948.89
+Scikit-learn R-squared: 0.9520
+
+Suggested budget allocation (illustrative demo)
+TV: 25,000
+Search: 25,000
+Social: 25,000
+Display: 25,000
+Optimizer objective score: 616.9861
+
+Important: This is a teaching demonstration using a small synthetic dataset.
+Do not use these estimates as real-world financial or advertising advice.
+
+OLS model summary
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                  sales   R-squared:                       1.000
+Model:                            OLS   Adj. R-squared:                  0.999
+Method:                 Least Squares   F-statistic:                     1487.
+Date:                Tue, 01 Dec 2026   Prob (F-statistic):           2.29e-13
+Time:                        19:49:43   Log-Likelihood:                -177.36
+No. Observations:                  24   AIC:                             384.7
+Df Residuals:                       9   BIC:                             402.4
+Df Model:                          14                                         
+Covariance Type:            nonrobust                                         
+================================================================================================
+                                   coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------------------
+Intercept                     6.799e+04   2.95e+04      2.304      0.047    1245.019    1.35e+05
+C(region)[T.South]           -6495.6003   2106.537     -3.084      0.013   -1.13e+04   -1730.282
+bs(tv_adstock, df=3)[0]       1.728e+04   4.57e+04      0.378      0.714   -8.61e+04    1.21e+05
+bs(tv_adstock, df=3)[1]      -7353.9039   1.07e+05     -0.069      0.947    -2.5e+05    2.35e+05
+bs(tv_adstock, df=3)[2]      -4.132e+04   2.21e+05     -0.187      0.856   -5.41e+05    4.59e+05
+bs(search_adstock, df=3)[0]   5546.9786   3.09e+04      0.179      0.862   -6.45e+04    7.56e+04
+bs(search_adstock, df=3)[1]  -2.691e+04   8.44e+04     -0.319      0.757   -2.18e+05    1.64e+05
+bs(search_adstock, df=3)[2]  -7.084e+04    1.8e+05     -0.394      0.703   -4.78e+05    3.36e+05
+bs(social_adstock, df=3)[0]  -1.676e+05   6.65e+04     -2.521      0.033   -3.18e+05   -1.72e+04
+bs(social_adstock, df=3)[1]  -8.314e+04    2.3e+04     -3.615      0.006   -1.35e+05   -3.11e+04
+bs(social_adstock, df=3)[2]  -8.222e+04   3.66e+04     -2.248      0.051   -1.65e+05     501.289
+bs(display_adstock, df=3)[0]  1.196e+05   5.55e+04      2.157      0.059   -5817.370    2.45e+05
+bs(display_adstock, df=3)[1]  4.969e+04   1.82e+04      2.734      0.023    8571.454    9.08e+04
+bs(display_adstock, df=3)[2]  5.377e+04   2.74e+04      1.962      0.081   -8226.658    1.16e+05
+tv_adstock:search_adstock        0.0002      0.000      0.504      0.626      -0.001       0.001
+==============================================================================
+Omnibus:                        0.325   Durbin-Watson:                   3.006
+Prob(Omnibus):                  0.850   Jarque-Bera (JB):                0.043
+Skew:                          -0.102   Prob(JB):                        0.979
+Kurtosis:                       2.963   Cond. No.                     1.39e+12
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.39e+12. This might indicate that there are
+strong multicollinearity or other numerical problems.
