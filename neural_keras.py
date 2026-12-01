@@ -1,4 +1,3 @@
-"""Unit V optional: Keras neural MMM for comparison with the PyTorch model."""
 import pandas as pd
 import numpy as np
 from sklearn.preprocessing import StandardScaler

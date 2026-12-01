@@ -1,4 +1,4 @@
-"""Unit V optional: PySpark ETL/audit job. Run only after installing PySpark."""
+"""Run only after installing PySpark."""
 from pyspark.sql import SparkSession, functions as F
 from pyspark.sql.window import Window
 

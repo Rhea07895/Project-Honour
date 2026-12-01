@@ -1,4 +1,4 @@
-"""Main entry point. Run with: python run_project.py"""
+"""Run with: python run_project.py"""
 from pathlib import Path
 import pandas as pd
 from src.ingestion import CampaignDataManager, CSVSpendReader
