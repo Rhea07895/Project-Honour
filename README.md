@@ -10,8 +10,7 @@ This project reads advertising spend for TV, Search, Social and Display, aligns 
 The included dataset is **synthetic demonstration data**, not real company data.
 
 ## Folder structure
-```text
-assignment13_marketing_mix_optimizer/
+Assignment13_Rhea_Honour/
 ├── data/
 │   └── marketing_data.csv
 ├── src/
@@ -24,10 +23,11 @@ assignment13_marketing_mix_optimizer/
 ├── marketing_audit/
 │   ├── __init__.py
 │   └── audit.py
-├── outputs/                 # created when the project runs
+├── outputs/
 ├── run_project.py
 ├── spark_job.py
 ├── neural_model.py
+├── neural_keras.py
 ├── setup.py
 ├── requirements.txt
 └── README.md
@@ -101,20 +101,13 @@ The assignment brief mentions very large/billion-row data. This student implemen
 - **Marketing Mix Modeling:** estimates the relationship between marketing channels and sales.
 - **Budget optimizer:** searches combinations of channel budgets under a fixed total budget using a simple response-score objective. It is an educational optimizer, not a production causal budget allocator.
 
-## GitHub upload
-Create an empty GitHub repository named `assignment13-marketing-mix-optimizer`. Then run:
+## GitHub repository
+
+Repository: https://github.com/Rhea07895/Project-Honour
+
+To upload future changes, run:
 
 ```bash
-git init
 git add .
-git commit -m "Add Assignment 13 Marketing Mix Modeling project"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/assignment13-marketing-mix-optimizer.git
-git push -u origin main
-```
-
-Replace `YOUR-USERNAME` with your GitHub username. If Git says `remote origin already exists`, use:
-```bash
-git remote set-url origin https://github.com/YOUR-USERNAME/assignment13-marketing-mix-optimizer.git
-git push -u origin main
-```
+git commit -m "Update Assignment 13 project"
+git push origin main
